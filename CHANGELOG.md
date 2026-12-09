@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.13] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.25.0: board zoom with clue bands on every side,
+  board refreshes through the screen.
+- Famous-village aliases no longer use characters under trademark or current
+  copyright (42 English, 62 French: superheroes, film, comic and cartoon
+  characters, Le Petit Prince...); they are replaced one for one with
+  public-domain literary and folk characters (the Three Musketeers, Tom Sawyer,
+  Jim Hawkins, Guignol, Baba Yaga...). Three French narration lines no longer
+  name Astérix or Hercule Poirot. Seeded alias picks may differ from the
+  previous version.
+
 ## [1.1.12] - 2026-12-09
 
 ### Changed

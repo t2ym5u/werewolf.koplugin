@@ -439,7 +439,7 @@ return {
         "Triste nouvelle : %1 avait oublié de fermer ses volets.",
         "Le chat de %1 attend devant la porte. Il attendra longtemps.",
         "Même Sherlock Holmes n'aurait rien pu faire pour %1.",
-        "%1 a fini au banquet d'Astérix… mais côté sanglier.",
+        "%1 a fini au banquet gaulois… mais côté sanglier.",
         "La chorale du village chantera désormais sans %1. Toujours aussi faux, mais sans %1.",
         "%1 ne montera jamais en haut de la tour Eiffel. Ni ailleurs, d'ailleurs.",
         "%1 a fait sa dernière sieste. Elle a été longue.",
@@ -720,7 +720,7 @@ return {
     win = {
         village = {
             "Le village gagne ! Le dernier loup-garou est tombé ; cette nuit, tout le monde dormira sur ses deux oreilles.",
-            "Victoire du village ! Plus un seul loup-garou : grand banquet sur la place, comme à la fin d'Astérix.",
+            "Victoire du village ! Plus un seul loup-garou : grand banquet sur la place, comme au village gaulois.",
             "Le village gagne ! Les loups-garous sont partis, la fête peut commencer.",
             "Victoire du village ! Ce soir, on dort les fenêtres ouvertes.",
             "Le village gagne ! Les cloches sonnent, les guirlandes sortent, et plus personne ne dort d'un œil.",

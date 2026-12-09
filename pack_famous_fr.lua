@@ -18,7 +18,7 @@ return {
         debate = {
             "Place au débat ! Sherlock Holmes aurait déjà trouvé. À vous de jouer.",
             "Les grands esprits de l'Histoire se réunissent sur la place. Il y a un loup-garou parmi vous, élémentaire !",
-            "Que les célébrités se disputent ! Appliquez la méthode d'Hercule Poirot : soupçonnez tout le monde.",
+            "Que les célébrités se disputent ! Appliquez la méthode de Rouletabille : soupçonnez tout le monde.",
         },
         vote = {
             "Le village des légendes vote. L'Histoire retiendra votre choix.",
